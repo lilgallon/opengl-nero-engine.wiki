@@ -1,3 +1,18 @@
+# Import the engine
+## Using .jar
+Download the .jar from the github [release page](https://github.com/N3ROO/nero-engine/releases). Then import it to your project as an external library.
+
+## Using maven
+Add these lines to maven:
+
+```xml
+<dependency>
+    <groupId>io.github.n3roo</groupId>
+    <artifactId>nero-engine</artifactId>
+    <version>**Engine still not released**</version>
+</dependency>
+```
+
 # Start the engine
 To start the engine you only need one line of code. Then you can use everything you want with the engine.
 
