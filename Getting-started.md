@@ -12,16 +12,16 @@ public static void main(String[] args){
 If you want to log, you should use the [log4j2](https://logging.apache.org/log4j/2.x/) logger since the engine already uses this one, and it is already configurated. To use it you need to add these lines to maven:
 
 ```xml
-        <dependency>
-            <groupId>org.apache.logging.log4j</groupId>
-            <artifactId>log4j-api</artifactId>
-            <version>2.11.1</version>
-        </dependency>
-        <dependency>
-            <groupId>org.apache.logging.log4j</groupId>
-            <artifactId>log4j-core</artifactId>
-            <version>2.11.1</version>
-        </dependency>
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-api</artifactId>
+    <version>2.11.1</version>
+</dependency>
+<dependency>
+     <groupId>org.apache.logging.log4j</groupId>
+     <artifactId>log4j-core</artifactId>
+      <version>2.11.1</version>
+</dependency>
 ```
 
 Then, you need to use:
